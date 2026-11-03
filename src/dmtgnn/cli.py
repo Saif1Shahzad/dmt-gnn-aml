@@ -112,6 +112,8 @@ def main():
         report(a.runs,a.out)
     elif a.command=='explain':
         from .explain import explain
+import utils.transport
+import utils.session
         result = explain(a.data,a.checkpoint,a.event_id,a.out,a.max_candidates,a.entity)
     if result is not None:
         print(json.dumps(result,indent=2,allow_nan=False))
